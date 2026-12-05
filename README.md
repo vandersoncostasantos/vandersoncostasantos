@@ -13,7 +13,7 @@
 
 I am a **Principal Engineer & Tech Lead** based in Brazil with 20+ years in software engineering and 7+ years leading development teams. Over the past decade my work has focused on multi-tenant SaaS products (HR Tech / ATS and Healthcare), Kubernetes infrastructure, and practical AI systems in production.
 
-Most of my day-to-day commits live in private company repositories, which is why the activity graph is mostly private work. Publicly, I am building **Talvoro**, an open-source AI-native ATS written in Rust and React, alongside smaller tools from my own engineering workflow.
+Most of my day-to-day commits live in private company repositories, which is why the activity graph is mostly private work. Publicly, I lead the architecture and engineering of **Talvoro** ([talvoro.app](https://talvoro.app)), an open-source AI-native ATS written in Rust and React, alongside smaller tools from my own engineering workflow.
 
 ---
 
