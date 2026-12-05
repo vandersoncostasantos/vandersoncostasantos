@@ -56,6 +56,6 @@ Global-first Applicant Tracking System under an open-core model (`AGPL-3.0` + En
 
 ### Background & Contact
 
-- **Languages:** English (Full Professional), Spanish (Working), Portuguese (Native)
+- **Languages:** Portuguese (Native), English (Upper-Intermediate, B2), Spanish (Intermediate, B1)
 - **Certifications:** PMP, Professional Scrum Master I (PSM I), ITIL Foundation
 - **Reach me:** [linkedin.com/in/vandersonsantos](https://www.linkedin.com/in/vandersonsantos) or [vcsantos@gmail.com](mailto:vcsantos@gmail.com)
