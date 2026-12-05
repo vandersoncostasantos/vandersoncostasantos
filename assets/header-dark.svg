@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" fill="none" role="img" aria-label="Vanderson Santos — Principal Engineer &amp; Tech Lead">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="839" height="155" rx="8" />
+    </clipPath>
+    <linearGradient id="grid-fade-dark" x1="590" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#262c36" stop-opacity="0" />
+      <stop offset="35%" stop-color="#262c36" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#262c36" stop-opacity="0.65" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Base Surface -->
+    <rect x="0.5" y="0.5" width="839" height="155" rx="8" fill="#11161d" />
+
+    <!-- Right-third subtle architectural grid -->
+    <g stroke="url(#grid-fade-dark)" stroke-width="1">
+      <line x1="610" y1="0" x2="610" y2="156" />
+      <line x1="660" y1="0" x2="660" y2="156" />
+      <line x1="710" y1="0" x2="710" y2="156" />
+      <line x1="760" y1="0" x2="760" y2="156" />
+      <line x1="810" y1="0" x2="810" y2="156" />
+      <line x1="590" y1="41" x2="840" y2="41" />
+      <line x1="590" y1="78" x2="840" y2="78" />
+      <line x1="590" y1="115" x2="840" y2="115" />
+    </g>
+
+    <!-- Restrained system path & focal node -->
+    <path d="M 610 115 L 660 115 L 660 78 L 760 78" stroke="#30363d" stroke-width="1.25" />
+    <line x1="760" y1="78" x2="760" y2="115" stroke="#262c36" stroke-width="1.25" stroke-dasharray="3 3" />
+    <circle cx="610" cy="115" r="2.5" fill="#11161d" stroke="#484f58" stroke-width="1.25" />
+    <circle cx="660" cy="78" r="2.5" fill="#11161d" stroke="#484f58" stroke-width="1.25" />
+    <circle cx="760" cy="115" r="2.5" fill="#11161d" stroke="#484f58" stroke-width="1.25" />
+    <circle cx="760" cy="78" r="9" stroke="#14b8a6" stroke-opacity="0.32" stroke-width="1" />
+    <circle cx="760" cy="78" r="3.2" fill="#14b8a6" />
+
+    <!-- Left structural accent bar -->
+    <rect x="28" y="34" width="2" height="48" rx="1" fill="#14b8a6" />
+
+    <!-- Editorial typography -->
+    <text x="44" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.02em">Vanderson Santos</text>
+    <text x="44" y="79" fill="#9ea7b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Principal Engineer &amp; Tech Lead</text>
+
+    <text x="44" y="126" fill="#7d8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.04em">BRAZIL (UTC-3)  /  RUST · TYPESCRIPT · KUBERNETES · AI SYSTEMS</text>
+
+    <!-- Availability pill -->
+    <rect x="544" y="28" width="268" height="26" rx="13" fill="#0d1f1e" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="560" cy="41" r="3" fill="#14b8a6" />
+    <text x="572" y="45" fill="#5eead4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Open to global remote opportunities</text>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.5" y="0.5" width="839" height="155" rx="8" stroke="#262c36" stroke-width="1" />
+</svg>
