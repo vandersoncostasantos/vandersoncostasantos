@@ -6,21 +6,21 @@
 
 <p align="left">
   <a href="https://www.linkedin.com/in/vandersonsantos">LinkedIn</a> &nbsp;/&nbsp;
-  <a href="https://talvoro.app">Talvoro</a> &nbsp;/&nbsp;
+  <a href="https://github.com/talvoro/talvoro">Talvoro</a> &nbsp;/&nbsp;
   <a href="mailto:vcsantos@gmail.com">vcsantos@gmail.com</a> &nbsp;/&nbsp;
   <strong>Open to global remote opportunities</strong> (Brazil, UTC-3 — US &amp; EU overlap)
 </p>
 
 I am a **Principal Engineer & Tech Lead** based in Brazil with 20+ years in software engineering and 7+ years leading development teams. Over the past decade my work has focused on multi-tenant SaaS products (HR Tech / ATS and Healthcare), Kubernetes infrastructure, and practical AI systems in production.
 
-Most of my day-to-day commits live in private company repositories, which is why the activity graph is mostly private work. Publicly, I lead the architecture and engineering of **Talvoro** ([talvoro.app](https://talvoro.app)), an open-source AI-native ATS written in Rust and React, alongside smaller tools from my own engineering workflow.
+Most of my day-to-day commits live in private company repositories, which is why the activity graph is mostly private work. Publicly, I lead the architecture and engineering of **[Talvoro](https://github.com/talvoro/talvoro)**, an open-source AI-native ATS written in Rust and React, alongside smaller tools from my own engineering workflow.
 
 ---
 
 ### Open Source
 
 #### [talvoro/talvoro](https://github.com/talvoro/talvoro) — Open-Source AI-Native ATS
-Global-first Applicant Tracking System under an open-core model (`AGPL-3.0` + Enterprise), at [talvoro.app](https://talvoro.app).
+Global-first Applicant Tracking System under an open-core model (`AGPL-3.0` + Enterprise).
 
 - **Stack:** Rust workspace (`Axum`, `SQLx`, `Tokio`, `Underway`, `utoipa` OpenAPI 3.1, `rustls`), PostgreSQL 17 with `pgvector`, and React 19 + TanStack + Tailwind CSS v4.
 - **Compliance & auditability:** Built around candidate consent, explainable match criteria with citations, hash-chained AI audit logs, blind scorecards, and modular country packs (US/FCRA, EU/GDPR & AI Act, Brazil/LGPD).
